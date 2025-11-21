@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GameHub - Your Gaming Destination</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">Tristan's Game Vault</h1>
+      <nav class="nav">
+        <a href="#" class="nav-link active" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <!-- Home Page -->
+      <section id="home-page" class="page active">
+        <div class="hero">
+          <h2 class="hero-title">Discover Amazing Games</h2>
+          <p class="hero-subtitle">Choose your favorite genre and start playing</p>
+        </div>
+
+        <div class="genres-grid">
+          <button class="genre-card" data-genre="horror">
+            <div class="genre-icon">🐻</div>
+            <h3 class="genre-title">Horror</h3>
+            <p class="genre-description">Spooky Pligger Skeletons</p>
+          </button>
+
+          <button class="genre-card" data-genre="popular">
+            <div class="genre-icon">🔥</div>
+            <h3 class="genre-title">Popular Games</h3>
+            <p class="genre-description">Mind-bending challenges</p>
+          </button>
+
+          <button class="genre-card" data-genre="io">
+            <div class="genre-icon">🕹️</div>
+            <h3 class="genre-title">io Games</h3>
+            <p class="genre-description">Classic browser fun</p>
+          </button>
+        </div>
+      </section>
+
+      <!-- Genre Pages -->
+      <section id="horror-page" class="page genre-page">
+        <div class="page-header">
+          <button class="back-btn" data-back="home">← Back to Genres</button>
+          <h2 class="page-title">Horror Games</h2>
+        </div>
+        <div class="games-grid" id="horror-games"></div>
+      </section>
+
+      <section id="popular-page" class="page genre-page">
+        <div class="page-header">
+          <button class="back-btn" data-back="home">← Back to Genres</button>
+          <h2 class="page-title">Popular Games</h2>
+        </div>
+        <div class="games-grid" id="popular-games"></div>
+      </section>
+
+      <section id="io-page" class="page genre-page">
+        <div class="page-header">
+          <button class="back-btn" data-back="home">← Back to Genres</button>
+          <h2 class="page-title">io Games</h2>
+        </div>
+        <div class="games-grid" id="io-games"></div>
+      </section>
+
+
+      <!-- Game Player Page -->
+      <section id="game-player" class="page">
+        <div class="game-header">
+          <button class="back-btn" id="back-to-genre">← Back to Games</button>
+          <h2 id="current-game-title" class="game-title"></h2>
+          <button id="fullscreen-btn" class="fullscreen-btn">Fullscreen</button>
+        </div>
+        <div class="game-container">
+          <iframe id="game-frame" src="" frameborder="0"></iframe>
+        </div>
+      </section>
+
+      <!-- About Page -->
+      <section id="about-page" class="page">
+        <div class="content-page">
+          <h2>About GameHub</h2>
+          <p>
+            Welcome to Tristans Game Vault, your ultimate destination for browser-based
+            gaming. We host a curated collection of games across multiple
+            genres, all playable directly in your browser.
+          </p>
+          <p>
+            Our mission is to provide easy access to quality games without the
+            need for downloads or installations. Just click and play!
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Page -->
+      <section id="contact-page" class="page">
+        <div class="content-page">
+          <h2>Contact Us</h2>
+          <p>Have a game you'd like to see hosted? Found a bug? We'd love to hear from you!</p>
+          <div class="contact-info">
+            <p><strong>Email:</strong> contact@gamehub.com</p>
+            <p><strong>Discord:</strong> GameHub Community</p>
+            <p><strong>Twitter:</strong> @GameHubOfficial</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 GameHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
